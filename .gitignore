@@ -1,0 +1,27 @@
+# Build artifacts
+/runtime/server
+*.so
+*.a
+*.h
+
+# Android build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# Android jniLibs (built by scripts/build-android.sh)
+android/app/src/main/jniLibs/
+
+# Model files (large binaries – obtain separately; see models/README.md)
+*.onnx
+*.pt
+*.pb
+
+# Go toolchain
+/runtime/vendor/
+
+# IDEs
+.idea/
+*.iml
+.DS_Store
