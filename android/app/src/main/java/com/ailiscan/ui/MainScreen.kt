@@ -79,7 +79,7 @@ fun MainScreen(runtimeController: AIRuntimeController) {
                 DetectionOverlay(
                     detections = detections,
                     imageWidth = 640,
-                    imageHeight = 480,
+                    imageHeight = 640,
                     modifier = Modifier.fillMaxSize(),
                 )
             }

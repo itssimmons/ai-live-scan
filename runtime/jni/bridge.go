@@ -115,9 +115,9 @@ func Java_com_ailiscan_runtime_AIRuntimeController_startRuntime(env *C.JNIEnv, c
 	wsServer := server.NewServer(nil, logInfo)
 	eng := inference.NewEngine(det, func(detections []yolo.Detection, d time.Duration) {
 		wsServer.BroadcastDetection(detections, d)
-		for _, det := range detections {
+		for _, d := range detections {
 			logInfo("[YOLO] %s confidence=%.2f bbox=(%d,%d,%d,%d)",
-				det.Class, det.Confidence, int(det.X), int(det.Y), int(det.Width), int(det.Height))
+				d.Class, d.Confidence, int(d.X), int(d.Y), int(d.Width), int(d.Height))
 		}
 		logInfo("[YOLO] %d objects detected inference=%dms", len(detections), d.Milliseconds())
 	}, logInfo)

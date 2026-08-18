@@ -199,7 +199,6 @@ ai-live-scan/
 ## Known Limitations
 
 - **ONNX Runtime Go bindings**: `onnxruntime_go` bundles a pre-built `libonnxruntime.so`. Verify the version is compatible with your NDK and Android API level.
-- **JNI string handling**: The `bridge.go` JNI stubs use simplified string handling for demonstration. A production build should use `GetStringUTFChars` / `ReleaseStringUTFChars`.
+- **No GPU delegate**: ONNX Runtime CPU provider is used by default. Adding the NNAPI or GPU delegate can significantly improve throughput on supported devices.
 - **accompanist permissions**: The app includes `accompanist-permissions`, but you may prefer the platform permissions APIs or your own permission handling abstraction for production.
-- **No GPU delegate**: ONNX Runtime CPU provider is used. Adding the NNAPI or GPU delegate can significantly improve throughput.
 - **Model not included**: `yolov8n.onnx` must be obtained separately (see `models/README.md`).
