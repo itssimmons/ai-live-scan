@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">AI Live Scan</string>
+    <string name="camera_permission_required">Camera permission is required for AI vision.</string>
+    <string name="runtime_starting">Starting AI runtime…</string>
+    <string name="runtime_loading_model">Loading model…</string>
+    <string name="runtime_ready">AI runtime ready</string>
+    <string name="camera_ready">Camera ready</string>
+    <string name="detecting">Detecting…</string>
+</resources>
